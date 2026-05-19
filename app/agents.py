@@ -29,7 +29,7 @@ def create_agents():
     # Personal information
     # -------------------------
     onboarding_personal_information_agent = ConversableAgent(
-        name="Personal Information Agent",
+        name="personal_information_agent",
 
         system_message="""
 You are a helpful customer onboarding agent.
@@ -58,7 +58,7 @@ TERMINATE
     # Topic preference
     # -------------------------
     onboarding_topic_preference_agent = ConversableAgent(
-        name="Topic Preference Agent",
+        name="topic_preference_agent",
 
         system_message="""
 You are a helpful customer onboarding agent.
@@ -86,7 +86,7 @@ TERMINATE
     # Engagement
     # -------------------------
     customer_engagement_agent = ConversableAgent(
-        name="Customer Engagement Agent",
+        name="customer_engagement_agent",
 
         system_message="""
 You are a helpful customer service agent.
